@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="First of Many is a collection of browser games. Pick a game and play right away.">
+<title>First of Many | Game Library</title>
+<style>
+:root{color-scheme:dark;--bg:#111021;--panel:#201a36;--ink:#ffefd0;--muted:#c7bed9;--line:#554570;--accent:#ffd681;--pink:#e3a0ed}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}main{width:min(100% - 2rem,56rem);margin-inline:auto;padding:clamp(2rem,7vw,5.2rem) 0 2rem}header{padding-bottom:clamp(1.5rem,4vw,2.8rem);border-bottom:1px solid var(--line)}.eyebrow{color:var(--pink);font:700 .8rem/1.4 ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;margin:0 0 .75rem}h1,h2,h3{line-height:1.1;margin:0}h1{font:800 clamp(2.65rem,8vw,5rem)/1 ui-monospace,monospace;letter-spacing:-.075em;color:var(--accent)}header p:last-child{margin:1rem 0 0;color:var(--muted);max-width:36rem}section{margin-top:1.8rem}h2{font-size:1.2rem;margin-bottom:1rem}.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,23rem),1fr));gap:1rem}.game{overflow:hidden;border:1px solid var(--line);border-radius:14px;background:var(--panel);display:flex;flex-direction:column}.cover{min-height:9rem;aspect-ratio:3.15;position:relative;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 75% 100%,#7a3969,transparent 60%),linear-gradient(125deg,#1c2249,#302053 65%,#392453);display:grid;align-items:end;padding:1rem 1.2rem}.cover:before{content:"";z-index:-1;position:absolute;inset:0;background-image:radial-gradient(circle,#f0c8ed 1px,transparent 2px),radial-gradient(circle,#bda2ef 1px,transparent 2px);background-size:53px 41px,79px 61px;background-position:17px 10px,4px 24px;opacity:.58}.cover:after{content:"";z-index:-1;position:absolute;height:8px;width:70%;right:-8%;top:30%;transform:rotate(-17deg);background:linear-gradient(90deg,transparent,#f978ad 32%,#ffc176 53%,#83f1d3 73%,#ad91ff);box-shadow:0 9px 0 -2px #8b6dcc70,0 -9px 0 -2px #ff9b9e60}.cover span{font:700 .78rem ui-monospace,monospace;letter-spacing:.12em;color:#fff3df;text-shadow:0 2px 4px #111021}.game-info{padding:1.2rem;display:flex;flex-direction:column;flex:1}.game h3{font-size:clamp(1.2rem,4vw,1.55rem)}.game p{margin:.7rem 0 1rem;color:var(--muted);max-width:42rem}.play{align-self:flex-start;margin-top:auto;display:inline-flex;align-items:center;min-height:44px;padding:.55rem 1rem;border-radius:8px;background:var(--accent);color:#241832;font-weight:800;text-decoration:none}.play:hover{background:#ffe6a8}.play:focus-visible{outline:3px solid #fff;outline-offset:4px}footer{border-top:1px solid var(--line);margin-top:2rem;padding-top:1rem;color:var(--muted);font-size:.88rem}
+</style>
+</head>
+<body>
+<main>
+<header><p class="eyebrow">The game library</p><h1>First of Many</h1><p>Pick a game and play right in your browser. This is where I’ll share the games I make next.</p></header>
+<section aria-labelledby="games-heading">
+<h2 id="games-heading">Play a game</h2>
+<div class="games">
+<!-- To add a game, copy this article, then change the genre, title, description, and relative link. -->
+<article class="game">
+<div class="cover" aria-hidden="true"><span>PIXEL PLATFORMER</span></div>
+<div class="game-info">
+<h3>Flowery: Omega Rescue</h3>
+<p>Free six trapped flowers, transform into Omega Flowery, and chase Giga Bowser through the stars.</p>
+<a class="play" href="./flowery.html" aria-label="Play Flowery: Omega Rescue">Play game <span aria-hidden="true">&nbsp;→</span></a>
+</div>
+</article>
+</div>
+</section>
+<footer>First of Many · Browser games</footer>
+</main>
+</body>
+</html>
